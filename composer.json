@@ -1,0 +1,9 @@
+{
+  "require": {
+    "php": ">=8.0",
+    "jenssegers/blade": "^1.4",
+    "illuminate/view": "^8.0",
+    "illuminate/filesystem": "^8.0",
+    "illuminate/events": "^8.0"
+  }
+}

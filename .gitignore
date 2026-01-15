@@ -1,0 +1,4 @@
+/vendor/
+/cache/
+/word-pdf(ss)/
+.env
